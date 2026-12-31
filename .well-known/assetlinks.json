@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.waari.gestion",
+      "sha256_cert_fingerprints": ["FD:68:B3:BC:59:AB:A3:A0:D5:82:32:FA:17:65:E8:F6:67:45:B8:96:38:30:33:FC:39:18:77:57:5C:A6:39:BC"]
+    }
+  }
+]
